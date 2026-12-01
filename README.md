@@ -76,14 +76,3 @@ Sou Desenvolvedor com 5 anos de experiência na área de tecnologia. Iniciei na 
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=white)
-
-
-<details>
-  <summary>:zap: GitHub Stats</summary>
-  <img height="172em" alt="Vini's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=vinisi12363&count_private=true&show_icons=true&theme=dark&bg_color"/>
-</details>
-
-<details>
-  <summary>:zap: Most Used Languages</summary>
-  <img height="172em" alt="Vini's GitHub Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinisi12363&layout=compact&langs_count=10&theme=dark&bg_color"/>
-</details>
